@@ -1,6 +1,6 @@
-# Welcome to the CS50P-L0rdCasc0 wiki!
+**# Welcome to the CS50P-L0rdCasc0 wiki!**
 
-# This is a roadmap of my project to finish the Python 2022 Course.
+**# This is a roadmap of my project to finish the Python 2022 Course.**
 
 ##  Lecture 0 - Functions, Variables:
   ### Lecture Notes -> _Completed_ (lost my notes due to a bug in the codespace :(, will write them again at the end of the project) 10/05/25
